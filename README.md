@@ -27,3 +27,12 @@ python -B evaluate.py --live  # OpenAI API 키가 설정된 경우
 ```
 
 비교표는 `results/eval-demo.md` 또는 `results/eval-openai.md`에 저장합니다. `results/traces.jsonl`의 실행 ID로 질문별 단계와 처리 시간을 찾을 수 있습니다. 로그에는 질문 원문, 답변 본문, API 키를 기록하지 않습니다.
+
+## 제출 산출물
+
+- [답변·출처·검증 화면](submission/01-answer-and-trace.png)
+- [근거 부족으로 답변을 보류한 화면](submission/02-missing-evidence.png)
+- [10문항 검증 전후 비교표](submission/eval-demo.md)
+- [화면 두 건과 평가 20회의 실행 로그](submission/traces-demo.jsonl)
+
+화면과 평가 결과는 API 키 없이 실행하는 샘플 모드에서 기록했습니다. 화면과 비교표의 실행 ID로 로그를 찾아 각 단계의 판단을 확인할 수 있습니다.
