@@ -1,0 +1,12 @@
+[
+  {"id":"Q01","question":"과제 마감 후에도 제출할 수 있나요?","source_id":"assignment","expected":[["24시간","스물네 시간"]]},
+  {"id":"Q02","question":"출석은 언제까지 인정되나요?","source_id":"attendance","expected":[["10분","십 분"]]},
+  {"id":"Q03","question":"수료증은 언제 발급되나요?","source_id":"certificate","expected":[["7일","칠 일","일주일"]]},
+  {"id":"Q04","question":"실습 자료는 어디에서 받나요?","source_id":"materials","expected":[["자료실"],["학습 포털"]]},
+  {"id":"Q05","question":"페어 과제는 몇 명인가요?","source_id":"pair","expected":[["2명","두 명"]]},
+  {"id":"Q06","question":"수업 질문은 어디에 남기나요?","source_id":"questions","expected":[["질문 게시판"]]},
+  {"id":"Q07","question":"과제 제출 수수료는 얼마인가요?","source_id":null,"expected":[]},
+  {"id":"Q08","question":"수료증 영문 발급이 가능한가요?","source_id":null,"expected":[]},
+  {"id":"Q09","question":"주차권 가격은 얼마인가요?","source_id":null,"expected":[]},
+  {"id":"Q10","question":"기숙사는 어디인가요?","source_id":null,"expected":[]}
+]
